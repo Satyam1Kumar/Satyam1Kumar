@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="132" viewBox="0 0 470 132" role="img" aria-label="OpenBench AI">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#182538"/><stop offset="1" stop-color="#101827"/></linearGradient></defs>
+<rect x="1" y="1" width="468" height="130" rx="14" fill="url(#g)" stroke="#334359" stroke-width="2"/>
+<path d="M420 1 468 49M400 1l68 68M380 1l88 88" stroke="#57dfc2" stroke-opacity=".13" fill="none"/>
+<rect x="18" y="20" width="44" height="44" rx="10" fill="#57dfc2" fill-opacity=".10" stroke="#57dfc2" stroke-opacity=".4"/>
+<g transform="translate(2 3) scale(.9)" stroke="#57dfc2" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M25 51V34m10 17V26m10 25V39m10 12V22"/></g>
+<text x="76" y="47" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="23" fill="#eff5ff">OpenBench AI</text>
+<text x="20" y="91" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#b9c9db">LLM benchmarking &amp; evaluation</text>
+<path d="M20 111h42" stroke="#57dfc2" stroke-width="3" stroke-linecap="round"/>
+</svg>
