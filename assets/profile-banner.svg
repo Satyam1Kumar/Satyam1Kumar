@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Satyam Kumar — Software Developer and AI Enthusiast">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#13283a"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#36e5c3"/><stop offset="1" stop-color="#8295ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#21bfa9" stop-opacity=".19"/><stop offset="1" stop-color="#21bfa9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91b9d4" stroke-opacity=".075"/></pattern>
+ <clipPath id="clip"><rect width="1000" height="320" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="320" fill="url(#bg)"/><rect width="1000" height="320" fill="url(#grid)"/>
+<ellipse cx="813" cy="155" rx="230" ry="170" fill="url(#glow)"/>
+<g fill="none" stroke="url(#accent)" stroke-width="1.25" opacity=".65">
+<path d="M690 158 755 75 846 48 926 103 951 193 879 260 777 248 690 158 805 142 755 75 M805 142 846 48 M805 142 926 103 M805 142 951 193 M805 142 879 260 M805 142 777 248 M755 75 777 248 M846 48 879 260 M926 103 879 260 M777 248 951 193"/>
+<path d="M690 158 846 48 951 193 777 248 926 103 755 75" opacity=".45"/>
+</g>
+<g fill="#5de6cd"><circle cx="690" cy="158" r="3"/><circle cx="755" cy="75" r="4"/><circle cx="846" cy="48" r="3"/><circle cx="926" cy="103" r="4"/><circle cx="951" cy="193" r="3"/><circle cx="879" cy="260" r="4"/><circle cx="777" cy="248" r="3"/><circle cx="805" cy="142" r="6"/></g>
+<rect x="54" y="56" width="30" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="54" y="87" fill="#68e6cc" font-family="monospace" font-size="13" letter-spacing="3">DEVELOPER PROFILE</text>
+<text x="50" y="161" fill="#f2f6ff" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Satyam Kumar</text>
+<text x="54" y="203" fill="#b9c9df" font-family="Arial,Helvetica,sans-serif" font-size="23">Software Developer · AI Enthusiast</text>
+<text x="54" y="260" fill="#83a2b9" font-family="monospace" font-size="14">BUILD  /  EXPLORE  /  LEARN</text>
+<rect x=".75" y=".75" width="998.5" height="318.5" rx="18" fill="none" stroke="#31445b" stroke-width="1.5"/>
+</g></svg>
