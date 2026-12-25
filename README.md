@@ -1,43 +1,32 @@
-<h1 align="center">Hi, I'm Satyam 👋</h1>
-
 <p align="center">
-  <b>Software Developer | AI & Machine Learning Enthusiast</b>
+  <img src="./assets/profile-banner.svg" alt="Satyam Kumar — Software Developer and AI Enthusiast" width="100%">
 </p>
 
 <p align="center">
-  Building useful software, exploring AI, and learning through projects.
+  Building useful software · Exploring AI · Learning by doing
+</p>
+
+## About me
+
+I'm Satyam, a software developer interested in AI, machine learning and full-stack applications. I enjoy exploring how ideas become useful tools and learning through hands-on projects.
+
+## Technologies
+
+`Python` · `JavaScript` · `TypeScript` · `React` · `Git`
+
+## Featured projects
+
+| | |
+| :--- | :--- |
+| [![OpenBench AI](./assets/openbench-ai.svg)](https://github.com/Satyam1Kumar/openbench-ai) | [![KanaDojo](./assets/kana-dojo.svg)](https://github.com/Satyam1Kumar/kana-dojo) |
+| [![Fake News Detection](./assets/ml-fake-news-detection.svg)](https://github.com/Satyam1Kumar/ml-fake-news-detection) | [![leadhound](./assets/leadhound.svg)](https://github.com/Satyam1Kumar/leadhound) |
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyam1Kumar&amp;theme=github-dark" alt="GitHub activity graph" width="100%">
 </p>
 
 ---
 
-## 🚀 About Me
-
-- 🤖 Interested in AI, machine learning and intelligent applications
-- 💻 Exploring full-stack development and developer tools
-- 🌱 Learning by building real-world projects
-- 📚 Always exploring new technologies
-
-## 🛠️ Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## 📌 Featured Repositories
-
-| Project | Focus |
-|---------|-------|
-| [OpenBench AI](https://github.com/Satyam1Kumar/openbench-ai) | LLM benchmarking and evaluation |
-| [KanaDojo](https://github.com/Satyam1Kumar/kana-dojo) | Japanese learning platform |
-| [Fake News Detection](https://github.com/Satyam1Kumar/ml-fake-news-detection) | Machine learning with logistic regression |
-| [Expense Tracker](https://github.com/Satyam1Kumar/Personal-Expense-Tracker) | Personal finance application |
-
-## 📊 GitHub Activity
-
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Satyam1Kumar&theme=github-dark)
-
----
-
-<p align="center">✨ Thanks for visiting my profile!</p>
+<p align="center"><sub>Thanks for visiting my profile.</sub></p>
