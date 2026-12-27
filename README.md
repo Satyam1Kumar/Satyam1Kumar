@@ -24,7 +24,7 @@ I'm Satyam, a software developer interested in AI, machine learning and full-sta
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyam1Kumar&amp;theme=github-dark" alt="GitHub activity graph" width="100%">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Satyam1Kumar&amp;theme=github-dark&amp;days=90" alt="GitHub activity graph" width="100%">
 </p>
 
 ---
